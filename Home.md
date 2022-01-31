@@ -1,6 +1,6 @@
 Welcome to the hyperion-remote-control wiki!
 
-There isn't much here yet, right now, this does server more as a notepad for long term/general todo items
+There isn't much here yet. Right now, this does server more as a notepad for long term/general todo items
 
 # ToDo
 - [ ] Remove Android Log dependency from ServerInformation package
